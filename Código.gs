@@ -2,6 +2,7 @@
 // ║   MONITOR DE FLOTA PRO — Codigo.gs  v6.1                ║
 // ║   GrupoGal · Sistema de Control Logístico               ║
 // ╚══════════════════════════════════════════════════════════════╝
+// Actualizacion al diciembre 2026
 
 const ID_LIBRO_PRINCIPAL = "11tSvKn5T6fEakLc9Oqp8UkKNg9HMTCs-qaB1aZImnfQ";
 const ID_LIBRO_BD_ = "1rAKnvS90U5nP1_e8Pa3YM8WsfcPnIQT3r1QYJ-dsCKk";
